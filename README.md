@@ -1,7 +1,7 @@
 # Emmanuel Onen
 ### Senior Systems Engineer | Infrastructure Architect | Cloud Engineer
 
-📍 George Town, Cayman Islands (EST — UTC-5)
+📍 Sandton Johannesburg, South Africa (GMT+2)
 🔗 [LinkedIn](https://linkedin.com/in/emmanuelonen) | 📧 eonenit@gmail.com
 
 ---
